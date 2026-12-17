@@ -10,18 +10,36 @@ I build AI-powered applications and turn data into working products. Lately that
 - 💬 &nbsp;Ask me about RAG, voice AI agents, or shipping ML end to end
 - 📬 &nbsp;Reach me at <a href="mailto:nealwillis0@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-nealwillis0@gmail.com-gray?style=flat-square&logo=gmail"></a>
 
-<h3>🚀 &nbsp;Featured Projects</h3>
+<h3>🚀 &nbsp;Live Demos: $0/month, runs in your browser</h3>
 
-**[FrontDesk AI](https://frontdesk-ai-one.vercel.app/)** · AI voice receptionist<br/>
-A voice agent that answers business calls and books appointments, with an operator console that logs every call's transcript, latency, and eval score. Every metric comes from real or synthetic calls, nothing mocked.<br/>
-<sub>`Next.js` · `TypeScript` · `Voice AI` · `LLM Agents` · `Evals`</sub>
+**[Sync Gap Reconciler](https://sync-gap-reconciler.vercel.app)** ([code](https://github.com/nealwillis/sync-gap-reconciler)) · In-browser SQL reconciliation<br/>
+DuckDB-WASM runs real SQL in the browser to audit a POS export against a back-office ledger, surfacing ~$431K in injected discrepancies across timezone cutoffs, missing voids, duplicates, and rounding drift. Editable SQL, row-level diffs, CSV/Markdown export.<br/>
+<sub>`TypeScript` · `React` · `DuckDB-WASM` · `SQL`</sub>
 
-**[JobPilot](https://jobpilot-beta-nine.vercel.app/)** · Full-stack LLM application<br/>
+**[LLM Eval Workbench](https://llm-eval-workbench.vercel.app)** ([code](https://github.com/nealwillis/llm-eval-workbench)) · LLM-as-judge evals & regression tracking<br/>
+Multi-model eval runs across simulated commits: pass rate, latency, cost, commit-over-commit regressions, failure-mode breakdown, and a side-by-side diff inspector. Ships a CLI eval gate and GitHub Actions workflow that fail a PR when pass rate drops.<br/>
+<sub>`TypeScript` · `React` · `LLM-as-judge` · `CI/CD`</sub>
+
+**[Browser RAG Inspector](https://browser-rag-inspector.vercel.app)** ([code](https://github.com/nealwillis/browser-rag-inspector)) · Hybrid RAG retrieval debugger<br/>
+BM25, in-browser MiniLM embeddings (Transformers.js in a Web Worker), and Reciprocal Rank Fusion side by side, with tweakable chunking and a visual chunk map showing why retrieval hits or misses.<br/>
+<sub>`TypeScript` · `React` · `Transformers.js` · `RAG` · `Hybrid Search`</sub>
+
+**[Patient Voice Bot (pgai-patient-voice-bot)](https://github.com/nealwillis/pgai-patient-voice-bot)** · Voice AI test harness<br/>
+A voice bot that phones an AI receptionist and role-plays 14 patient personas to find bugs, with stereo recordings, timestamped transcripts, and a hand-reviewed bug report.<br/>
+<sub>`Python` · `LiveKit Agents` · `Deepgram` · `Claude` · `Cartesia`</sub>
+
+<h3>🧰 &nbsp;More Projects</h3>
+
+**[JobPilot](https://jobpilot-beta-nine.vercel.app/)** ([code](https://github.com/nealwillis/jobpilot)) · Full-stack LLM application<br/>
 A job-search copilot built on Next.js and TypeScript, with a Postgres and pgvector RAG pipeline, agentic tool-calling on the Anthropic Claude API, model routing for cost control, and a batch evaluation harness that scores output quality.<br/>
 <sub>`Next.js` · `TypeScript` · `Claude API` · `PostgreSQL` · `pgvector` · `RAG`</sub>
 
+**[FrontDesk AI](https://github.com/nealwillis/frontdesk-ai)** · AI voice receptionist<br/>
+A voice agent that answers business calls and books appointments, with an operator console that logs every call's transcript, latency, and eval score.<br/>
+<sub>`Next.js` · `Python` · `Pipecat` · `Voice AI` · `LLM Agents` · `Evals`</sub>
+
 **[Willis Media Group](https://willis-media-portal.vercel.app/)** · Side hustle<br/>
-A productized video-editing service I built end to end, including a self-serve client portal for uploading footage, leaving timestamped feedback, tracking progress, and downloading finished videos. Taught me a lot about product, pricing, and shipping something people actually pay for.<br/>
+A productized video-editing service I built end to end, including a self-serve client portal for uploading footage, leaving timestamped feedback, tracking progress, and downloading finished videos.<br/>
 <sub>`Next.js` · `TypeScript` · `Full-stack` · `Product`</sub>
 
 <h3>🛠 &nbsp;Tech Stack</h3>
